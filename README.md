@@ -4,10 +4,13 @@
 Students often don't know which skills employers actually ask for, or how far they are from the role they want. This project analyses job postings across several roles to find the most in-demand skills for each role, then compares a student's current skills against a target role to show what is missing and what to learn first.
 
 ## Dataset
-- Source: To be selected (a public job postings dataset)
-- Content: job postings with role, skills and location details
-- Roles covered: Data Analyst, Business Analyst, Software Developer, Web Developer, Data Scientist
-- Size: To be updated after loading the data
+- Name: Data Science Job Postings & Skills (2024) by asaniczka
+- Source: https://www.kaggle.com/datasets/asaniczka/data-science-job-postings-and-skills
+- Licence: ODC Attribution License (ODC-By), https://opendatacommons.org/licenses/by/1-0/index.html
+- Attribution: Dataset created by asaniczka on Kaggle. This project uses the data for analysis and credits the author.
+- Files used: job_postings.csv (12,217 rows, 15 columns), job_skills.csv (12,217 rows, 2 columns)
+- Key columns: job_link, job_title, company, job_location, job_level, job_type (postings); job_link, job_skills (skills)
+- Content: LinkedIn job postings, with skills stored as one comma-separated list per posting
 
 ## Questions I am answering
 
